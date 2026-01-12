@@ -266,10 +266,12 @@ public class ReviewsFragment extends Fragment implements PublicReviewsAdapter.On
         call.enqueue(new Callback<SerResBasic>() {
             @Override
             public void onResponse(Call<SerResBasic> call, Response<SerResBasic> response) {
+//                Log.d("API_TEST","idRating: " + idRating + " reason: " + selectedReason + " token:");
+//                Log.d("API_TEST","response: " + response);
                 if (response.isSuccessful() && response.body() != null) {
                     Toast.makeText(getContext(), response.body().getMessage(), Toast.LENGTH_SHORT).show();
                 } else {
-                    Toast.makeText(getContext(), "Gửi báo cáo thất bại", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(getContext(), "Bạn đã báo cáo rồi", Toast.LENGTH_SHORT).show();
                 }
             }
 

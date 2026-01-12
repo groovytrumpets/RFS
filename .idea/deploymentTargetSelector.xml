@@ -4,10 +4,10 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2025-10-27T16:35:22.436148100Z">
+        <DropdownSelection timestamp="2025-11-10T17:59:01.418314300Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="PhysicalDevice" identifier="serial=3100b5a6e20923d9" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=C:\Users\nguye\.android\avd\iPhone_17.avd" />
             </handle>
           </Target>
         </DropdownSelection>
